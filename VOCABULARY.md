@@ -192,8 +192,8 @@ Lesson 14 was completed and its homework was submitted. Final answers provide co
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
-| `some` | quantifier: an unspecified amount or number in an affirmative report | Lesson 14 | practiced | final quantity choices, noun phrases, and sentences correct; does not necessarily mean a small amount |
-| `any` | quantifier: an indefinite quantity in a neutral question or with a negative word | Lesson 13 homework | practiced | final Lesson 14 quantity uses correct; earlier `any = każdy` did not fit the quantity sense; independent meaning recall remains unverified |
+| `some` | quantifier: an unspecified amount or number in an affirmative report | Lesson 14 | unstable | correct final review noun phrases and sentences; earlier live uncertainty about what it quantifies still needs a delayed meaning check; not necessarily a small amount |
+| `any` | quantifier: an indefinite quantity in a neutral question or with a negative word | Lesson 13 homework | unstable | final review uses include correct any appointments and not have any money, but one mixed absence report omits no/any; independent meaning recall remains unverified |
 | `car soap` | noun phrase: soap intended for washing a car | Lesson 14 | introduced | reading and homework support make the uncountable car-washing sense explicit |
 | `bucket` | countable noun: an open container used for carrying water or other liquids | Lesson 14 | practiced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/bucket), US /ˈbʌk·ɪt/, B1; `ведро`; final plural agreement and word-role answers correct |
 | `sponge` | countable noun: a soft item used for washing things | Lesson 14 | practiced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/sponge), US /spʌndʒ/; `губка`; final `a sponge`, questions, and plural repair correct |
@@ -207,27 +207,28 @@ Lesson 14 was completed and its homework was submitted. Final answers provide co
 | `prevent water and soap spots` | expression: stop marks from water or soap from appearing | Lesson 14 homework | introduced | [Cambridge: prevent](https://dictionary.cambridge.org/dictionary/essential-american-english/prevent), stop-from-happening sense; correct evidence sentence in homework |
 | `a gentle stream of water` | expression: a flow of water that is not strong | Lesson 14 homework | introduced | [Cambridge: gentle](https://dictionary.cambridge.org/dictionary/essential-american-english/gentle), not-strong sense; `несильная струя воды`; supported input |
 
-## Lesson 15: large quantities and drying a car
+## Lesson 15: review and drying a car; large quantities deferred
 
-Lesson 15 is prepared, not taught. `Towel` as a noun and `dry` as a verb are the two new active content senses. Longer reading expressions are input support. Speaking phrases can be modeled as whole expressions; they do not establish modal-grammar knowledge.
+Only the review, homework feedback, and drying-car reading were completed. Many/a lot of was not introduced. Towel, the verb dry, and the reading expressions have input exposure; recall and comprehension were not reported. Speaking phrases remain prepared because the speaking task was not reached. The original homework reading was replaced with familiar-grammar practice.
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
 | `many` | quantifier: a large number with a plural countable noun | Lesson 15 | prepared | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); common in questions and negatives, also possible in positives |
 | `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 15 | prepared | plural countable or uncountable noun; all three words stay together; noun controls is/are |
 | `not many / not a lot of` | negative quantity expressions: a number or amount is not large | Lesson 15 | prepared | do not explicitly state zero; zero remains possible |
-| `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; `two towels` |
-| `dry` | verb: remove water or make something no longer wet | Lesson 15 | prepared | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/dry), US /draɪ/, A2; `dry the car` = `вытереть машину насухо`; no adjective/verb contrast assessed |
-| `a microfiber towel` | noun phrase: a towel made of very fine synthetic fibers | Lesson 15 reading | prepared | `полотенце из микрофибры`; the source specifies this material; recognition support |
-| `do not press hard` | expression: avoid using strong pressure | Lesson 15 reading | prepared | `не нажимайте сильно`; gloss as a whole |
-| `soak up most of the water` | expression: absorb the main part of the water | Lesson 15 reading | prepared | `впитать основную часть воды`; most of and soak up are input only |
-| `small wet spots` | noun phrase: limited areas with water still on them | Lesson 15 reading | prepared | `небольшие мокрые участки`; recycle the water-covered sense of wet |
+| `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; reading exposure, recall unverified |
+| `dry` | verb: remove water or make something no longer wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/dry), US /draɪ/, A2; `dry the car` = `вытереть машину насухо`; reading exposure, not independently assessed |
+| `a microfiber towel` | noun phrase: a towel made of very fine synthetic fibers | Lesson 15 reading | introduced | `полотенце из микрофибры`; supported reading input |
+| `do not press hard` | expression: avoid using strong pressure | Lesson 15 reading | introduced | `не нажимайте сильно`; supported reading input |
+| `soak up most of the water` | expression: absorb the main part of the water | Lesson 15 reading | introduced | `впитать основную часть воды`; most of and soak up remain input only |
+| `small wet spots` | noun phrase: limited areas with water still on them | Lesson 15 reading | introduced | `небольшие мокрые участки`; recognition support, recall unverified |
 | `bring` | verb: take an item with you to a place | Lesson 15 speaking | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/essential-american-english/bring), US /brɪŋ/, A2; `принести / привезти`; use inside the supported phrase |
 | `I can bring ...` | fixed expression: offer to supply an item at the chosen place | Lesson 15 speaking | prepared | `Я могу принести или привезти ...`; whole-expression help, no modal construction test |
 | `We can use ...` | fixed expression: suggest an available place or item | Lesson 15 speaking | prepared | `Можно использовать ...`; whole-expression help |
-| `in the shade` | expression: away from direct sunlight | Lesson 15 homework | prepared | `в тени`; source's recommended washing location |
-| `when it is not sunny` | expression: at a time without strong sunshine | Lesson 15 homework | prepared | `когда не солнечно`; input support for the source's alternative washing time |
-| `drying too quickly / leaving spots` | expressions: losing water too fast and causing marks | Lesson 15 homework | prepared | `слишком быстро высыхать / оставлять пятна`; causal reading support, not new tense or participle practice |
+
+## Lesson 16: prepared consolidation
+
+No new active content vocabulary is planned. Use familiar nouns and verbs while explaining sentence patterns. The submitted review uses appointment correctly in controlled work; entries in the mixed translation came from an ambiguous Russian prompt, so it does not establish that the service sense was forgotten. Speaking chunks with bring and can remain prepared until their delivery is confirmed. The metalinguistic label pattern is defined in `GLOSSARY.md`.
 
 ## School vocabulary inventory
 

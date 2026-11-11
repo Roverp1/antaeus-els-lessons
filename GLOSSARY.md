@@ -10,7 +10,7 @@ The person, thing, or idea the sentence is about. English requires an explicit s
 _Avoid_: Doer. A subject does not always perform an action, as in `Math is hard`.
 
 **Complete subject**:
-All the words that name the subject, such as `your parents` or `my brother's car`. Replace the complete subject together when choosing a pronoun.
+All the words that name the subject, such as `your parents` or `my brother's car`. Replace the complete subject together when choosing a pronoun in the named-subject be and action-verb patterns. The there pattern has its own noun-agreement row.
 _Avoid_: First word, subject word.
 
 **Subject pronoun**:
@@ -22,7 +22,7 @@ A complete unit with a subject and a verb: `My brother works at home.` A group m
 _Avoid_: Phrase. A phrase does not contain a complete subject-verb structure.
 
 **`there is / there are`**:
-A pattern for reporting or asking whether people or things are present: `There is a scarf in the car.` / `Are there two rings in the office?` Match `is` or `are` to the singular or plural noun, including after `no`.
+A present-simple pattern with be for reporting or asking whether people or things are present: `There is a scarf in the car.` / `Are there two rings in the office?` There fills the subject position in this construction; choose is/are from the following noun phrase, including after no.
 _Avoid_: Treating the place (`in the car`) as the word that controls `is` or `are`.
 
 ## Verbs
@@ -40,7 +40,7 @@ The beginner course label for a main verb other than `to be`, including `drive`,
 _Avoid_: Normal verb. Not every verb in this group describes physical movement.
 
 **Basic verb**:
-The verb form without third-person `-s`: `drive`, `work`, `need`. Use the basic verb after `do not` and `does not`.
+The verb form without third-person `-s`: `drive`, `work`, `need`. Use the basic verb after do/does in questions and do not/does not in negatives.
 _Avoid_: Infinitive when `to` is not present.
 
 ## Time and forms
@@ -84,8 +84,8 @@ A noun form that refers to one person or thing: `a car`, `an engine`.
 _Avoid_: One noun. A noun can be singular even when a number is not written.
 
 **Plural noun**:
-A noun form that refers to more than one person or thing: `two cars`, `three engines`.
-_Avoid_: Many noun. Use the grammar term `plural`.
+A noun form such as `cars` or `appointments`, used in phrases like `two cars`, `some cars`, and `not any cars`. A plural form can occur when the quantity is zero or unspecified.
+_Avoid_: Many noun, or saying that a plural form always means several things actually exist. Use the grammar term `plural`.
 
 **Article**:
 A small word before a noun. `A` and `an` introduce one non-specific person or thing that can be counted; choose between them by the following sound.
@@ -111,7 +111,13 @@ Refers to an unspecified amount or number: `some oil`, `some tools`. It does not
 Asks whether an amount or any items are available, or occurs with `not` to report absence: `Is there any oil?`; `There are not any tools`. In these patterns, use an uncountable noun or a plural countable noun.
 _Avoid_: One fixed translation for every use of `any`, or saying `any` makes a sentence negative by itself.
 
-## Prepared terms: Lesson 15
+## Prepared label: Lesson 16
+
+**Pattern (course label)**:
+A way of arranging words to express a message. The lesson compares there is/are, named subject + be, and familiar action-verb patterns, all in present simple. Several patterns can sometimes express related information; choose a complete frame and preserve the intended meaning.
+_Avoid_: Treating these as three separate tenses or as an exhaustive classification of English clauses.
+
+## Deferred terms: many and a lot of
 
 **`many`**:
 A large number, used before plural countable nouns: `many tools`, `many appointments`. It is common in questions and negatives and is also possible in positive statements.

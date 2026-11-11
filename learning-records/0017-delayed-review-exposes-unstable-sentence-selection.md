@@ -1,0 +1,3 @@
+# Delayed review exposes unstable sentence meanings and selection
+
+The opening review occupied most of Lesson 15 according to the tutor; only that exercise, homework feedback, and the drying-car reading were completed, so many/a lot of was not introduced. The student was unsure about the purpose of there is/are, its contrast with named-subject be and action-verb sentences, the quantity meaning of some/any, and plural any appointments in an absence statement; how much references helped is unreported. Replace the new-quantifier homework with short, blocked practice of familiar forms with references available, and use the next lesson to explain meaning-based sentence selection before returning to the quantifier progression.
