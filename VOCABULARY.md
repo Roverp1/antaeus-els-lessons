@@ -226,9 +226,19 @@ Only the review, homework feedback, and drying-car reading were completed. Many/
 | `I can bring ...` | fixed expression: offer to supply an item at the chosen place | Lesson 15 speaking | prepared | `Я могу принести или привезти ...`; whole-expression help, no modal construction test |
 | `We can use ...` | fixed expression: suggest an available place or item | Lesson 15 speaking | prepared | `Можно использовать ...`; whole-expression help |
 
-## Lesson 16: prepared consolidation
+## Lesson 16: sentence-pattern consolidation
 
-No new active content vocabulary is planned. Use familiar nouns and verbs while explaining sentence patterns. The submitted review uses appointment correctly in controlled work; entries in the mixed translation came from an ambiguous Russian prompt, so it does not establish that the service sense was forgotten. Speaking chunks with bring and can remain prepared until their delivery is confirmed. The metalinguistic label pattern is defined in `GLOSSARY.md`.
+Lesson 16 was taught with regular tutor prompting and its homework was submitted. It added no active content vocabulary. Final homework uses of equipment, oil, soap, bucket, sponge, and appointment are appropriate in their contexts; first attempts and reference use are unknown. The earlier entries translation came from an ambiguous Russian prompt and did not establish that the service sense was forgotten. The speaking task was not completed, so bring and can chunks remain prepared. The metalinguistic label pattern is defined in `GLOSSARY.md`.
+
+## Lesson 17: prepared self-directed selection
+
+Lesson 17 and its homework are prepared, not taught or assigned. Controlled practice uses familiar vocabulary, with towel help available. The reading adds two glossed content words and a preparation expression as input only. Their appearance in the material does not establish learning or independent use.
+
+| Entry | Sense and part of speech | First introduced | Status | Notes |
+| ----- | ------------------------ | ---------------- | ------ | ----- |
+| `shade / in the shade` | uncountable noun and phrase: a place protected from direct sunlight | Lesson 17 reading | prepared | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/shade), US /ʃeɪd/, B1; `тень / в тени`; glossed reading input, not assessed production |
+| `hose` | countable noun: a flexible tube used to carry water | Lesson 17 reading | prepared | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/hose), US /hoʊz/; `шланг для воды`; glossed reading input; both speaking locations already have one |
+| `get your equipment ready` | expression: prepare the things needed for the activity | Lesson 17 reading | prepared | `подготовьте оборудование`; equipment and ready are familiar, while the complete preparation expression is supported input |
 
 ## School vocabulary inventory
 

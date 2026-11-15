@@ -111,10 +111,10 @@ Refers to an unspecified amount or number: `some oil`, `some tools`. It does not
 Asks whether an amount or any items are available, or occurs with `not` to report absence: `Is there any oil?`; `There are not any tools`. In these patterns, use an uncountable noun or a plural countable noun.
 _Avoid_: One fixed translation for every use of `any`, or saying `any` makes a sentence negative by itself.
 
-## Prepared label: Lesson 16
+## Sentence patterns
 
 **Pattern (course label)**:
-A way of arranging words to express a message. The lesson compares there is/are, named subject + be, and familiar action-verb patterns, all in present simple. Several patterns can sometimes express related information; choose a complete frame and preserve the intended meaning.
+A way of arranging words to express a message, introduced in Lesson 16. The course compares there is/are, named subject + be, and familiar action-verb patterns, all in present simple. Several patterns can sometimes express related information; choose a complete frame and preserve the intended meaning.
 _Avoid_: Treating these as three separate tenses or as an exhaustive classification of English clauses.
 
 ## Deferred terms: many and a lot of

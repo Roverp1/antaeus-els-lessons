@@ -32,6 +32,10 @@ Trusted sources for grammar decisions and lesson design. English File provides t
   Read the noun-phrase examples, subject-position section, and dummy-subject there section for Lesson 16. Supports distinguishing the bottle from in the bottle in a have question. Do not reduce subject to a physical doer or apply the named-subject pronoun algorithm to there.
 - [Cambridge Grammar: Present simple (I work)](https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work)
   Read the full form table before preparing Lesson 16. Supports do/does, do not/does not, and the basic verb after the helper. Broader tense uses and spelling extensions on the page are not new lesson content.
+- [Cambridge Grammar: Be](https://dictionary.cambridge.org/grammar/british-grammar/be)
+  The Place section was read before preparing Lesson 17. Supports be in a known subject's location statement. Use only the familiar present forms and question order; the page's continuous, passive, and modal material is outside this lesson's assessed scope.
+- [Cambridge Grammar: Have](https://dictionary.cambridge.org/grammar/british-grammar/have) and [Have got and have](https://dictionary.cambridge.org/grammar/british-grammar/have-got-and-have)
+  Read the main-verb possession examples and the do not have/do you have alternatives when planning Lesson 17. Supports the course's everyday American-English have pattern. Do not use the broader auxiliary-have material or a dialect contrast as a new lesson.
 - [CAST: Clarify vocabulary, symbols, and language structures](https://udlguidelines.cast.org/representation/language-symbols/vocabulary-symbols-structure/)
   Supports explicit sentence chunking, complete-subject marking, and making grammar relationships visible.
 - [CAST: Build fluencies with graduated support](https://udlguidelines.cast.org/action-expression/expression-communication/fluencies-practice-performance/)
@@ -44,6 +48,8 @@ Trusted sources for grammar decisions and lesson design. English File provides t
   Basis for brief delayed no-reference checks of previously learned grammar and checking answers after retrieval. Keep new grammar references available during instruction and homework.
 - [The Learning Scientists: Six strategies for effective learning](https://www.learningscientists.org/blog/2016/8/18-1)
   Overview of spacing, retrieval, interleaving, concrete examples, elaboration, and dual coding. Use these as lesson-design tools, not as student homework.
+- [Yana Weinstein and Megan Smith: Learn to Study Using Interleaving](https://www.learningscientists.org/blog/2016/8/11-1)
+  Published August 11, 2016; read while planning Lesson 17 alongside their retrieval-practice post. Explains how mixed practice can help distinguish related strategies, while warning against switching before sufficient practice. Lesson 17 applies this through a short supported block followed by unlabeled mixed messages; it does not treat immediate success as retention evidence.
 - [Paul Nation: The Four Strands (2007), author-hosted proof](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/2007-Four-strands.pdf)
   Distinguishes language-focused drills from meaning-focused output. Supports largely familiar content, communication strategies, role plays, and repetition. Review balance across the whole course, including homework. An untimed interaction trial is an adaptation; the paper's fluency-development strand includes encouragement to perform faster.
 - [YouTube: Learn English with Rebecca - `to be` lessons](https://www.youtube.com/results?search_query=learn+english+to+be+verb)
@@ -57,6 +63,7 @@ Trusted sources for grammar decisions and lesson design. English File provides t
   Published April 25, 2012; updated June 2, 2021. Illustration by Ted Slampyak. The accessible page's byline, publication details, and complete numbered instructions were read on October 25, 2026; the 2012 publication and named authors establish the human-written source. Lesson 14 adapts the two-bucket materials and sponge-rinsing instructions in steps 1, 4, and 5. Homework adapts the top-down washing, frequent sponge rinsing, keeping the car wet, and gentle final rinse in steps 5-6. Both passages were reviewed with `humanizer` active and remain advice, not invented personal events. Imperatives and a few glossed expressions are input only. The lesson passages are simplified adaptations, not original quotations.
   The byline, dates, and selected numbered instructions were checked directly again on November 1, 2026, before preparing Lesson 15. Its lesson adapts steps 6-7: the gentle final rinse, drying with a microfiber towel without strong pressure, then using a second towel on remaining wet spots. The original homework adapted step 1's shade or non-sunny conditions, premature drying and water spots, and selected materials. Both adaptations were written and reviewed with humanizer active. The webpage's `Dray` typo is not reproduced. After the Lesson 15 review exposed retention gaps, the homework passage was replaced with supported practice of familiar grammar. These are language readings, not maintenance assignments.
   The accessible source instructions were read again before Lesson 16. It revisits the existing Lesson 14 adaptation of steps 1, 4, and 5 without inventing events or turning advice into a story. Familiarity is deliberate; this repeat reading is not a fresh comprehension score. All newly written instructions, examples, keys, and tutor guidance follow the humanizer rules.
+  The byline, dates, and complete numbered source instructions were checked directly on November 15, 2026, before creating Lesson 17. Its fresh short passage adapts step 1's shade, water-spot prevention, and selected supplies, followed by step 3's pre-rinse. It preserves advice and source order; it is not an invented event or an exhaustive materials list. Shade and hose are glossed input, and the preparation expression remains unassessed. The passage and surrounding prose were reviewed with humanizer active.
 
 ## Lesson 14 vocabulary checks
 
@@ -71,6 +78,11 @@ Trusted sources for grammar decisions and lesson design. English File provides t
   Checked the countable cloth noun and the A2 verb meaning to make something no longer wet. Teach towel and dry the car; do not add an adjective/verb contrast for dry. The source's microfiber material and absorption instructions stay in glossed phrases.
 - [Cambridge Essential American English: bring](https://dictionary.cambridge.org/us/dictionary/essential-american-english/bring)
   Checked the A2 take-an-item-with-you sense for I can bring ... in the speaking task. This and We can use ... are optional whole-expression support, not a new modal-grammar system.
+
+## Lesson 17 vocabulary checks
+
+- [Cambridge Essential American English: shade](https://dictionary.cambridge.org/dictionary/essential-american-english/shade) and [hose](https://dictionary.cambridge.org/dictionary/essential-american-english/hose)
+  Checked November 15, 2026: the no-direct-sunlight noun sense, US /ʃeɪd/, and water-carrying tube sense, US /hoʊz/. The lesson glosses both and does not require their production. Other senses on the dictionary pages are outside the lesson.
 
 ## Speaking design and delivery
 

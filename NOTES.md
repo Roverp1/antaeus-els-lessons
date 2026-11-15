@@ -4,7 +4,7 @@ Student-specific state and course conventions. Read this file before creating or
 
 ## Current course state
 
-- Fourteen earlier lessons are complete. Lesson 15 was used for review and reading; its new grammar was deferred.
+- Lessons 1-14 are complete. Lesson 15 was used for review and reading; its new grammar was deferred. Lesson 16 was taught with regular tutor prompting, and its speaking task was not completed. Lesson 17 is prepared.
 - Lesson 3 taught present `to be`: positive, negative, question, and short-answer forms. Its material is archived under `legacy/`.
 - Lesson 4 (`lessons/0002-review-and-present-simple-positive.html`) taught positive action verbs and the distinction between `to be` and action verbs.
 - Lesson 5 (`lessons/0003-subjects-and-present-simple-negatives.html`) taught complete subjects and present-simple action negatives. The full lesson was completed, including the reading section and `sometimes`.
@@ -39,11 +39,39 @@ Student-specific state and course conventions. Read this file before creating or
 - The Lesson 15 Grammar review homework (`exercises/0012-many-and-a-lot-of-practice.html`) was submitted. Z.1-6 has 17/18 grammatically correct final answers: Z.5.3 uses `Does Mia needs any oil?`, while Z.7.2 correctly uses `Does Mia need oil?`. Full sentences in word-gap tasks are response-format differences, not grammar failures. The comma missing after No in Z.6 is punctuation, not a short-answer form error.
 - The mixed Z.7 has 12 clear matches, two construction problems, and one punctuation/intent mismatch. Item 5, `Does in the bottle have water?`, mixes a place with the subject position in a have question. Both `Is there any water in the bottle?` and `Does the bottle have water?` are grammatical repairs. In item 7, keep the successful there/are choice and complete the neutral absence expression with `no` or `not any`. The Russian записей was ambiguous; clarify the intended service appointments before judging the vocabulary choice entries.
 - Z.7 item 12 requested a statement, so `The equipment is ready` is the right word order. Check its added question mark without treating it as a failed be question. Z.7 items 2, 10, and 14 are grammatical without optional some/any. The student wrote this homework himself; resource use, earlier corrections, and first-attempt accuracy remain unknown.
-- Lesson 16 (`lessons/0014-choose-the-sentence-pattern.html`) and its homework (`exercises/0013-sentence-pattern-practice.html`) are prepared, not taught. The canonical sentence builder now includes purpose-based selection and the there pattern. Many/a lot of remains deferred.
+- Lesson 16 (`lessons/0014-choose-the-sentence-pattern.html`) was taught. The tutor reports that it went fairly smoothly and did not seem very challenging, but mixed sentence construction needed regular tutor prompting. No numerical first-attempt accuracy was reported. The car-wash speaking task was not completed; reading outcomes and the exact role of reference support remain unreported.
+- Lesson 16 homework (`exercises/0013-sentence-pattern-practice.html`) was submitted. Levels 1, 2, 4, 5, and 6 match the intended meanings and taught forms. The first two Level 3 absence rewrites are correct. For `The owner has not any tools`, practise the course's everyday American-English `The owner does not have any tools` pattern without introducing a possession-have variation lesson.
+- The 12 mixed answers contain ten complete sentences that keep the requested messages. Item 4, `Buckets in the car`, needs `The buckets are in the car`. Item 12, `Equipment in the office`, requested a question: `Is the equipment in the office?` Both omit be in a location pattern, while descriptions and agreement are correct elsewhere. This does not establish a general agreement problem.
+- Accept `Is he free?`, optional some/any omissions, and `Does Mia have the equipment?` in the submitted contexts. The scheduled wording in the appointments answer is grammatical but does not establish independent passive control. Homework reference use, first attempts, and correction sources remain unknown.
+- Lesson 17 (`lessons/0015-choose-and-complete-the-sentence.html`) and its homework (`exercises/0014-independent-sentence-pattern-practice.html`) are prepared, not taught. The canonical sentence builder now includes a final check for complete location sentences and the basic verb after do/does. Many/a lot of remains deferred.
 
 ## Current homework and next lesson
 
-The notes below describe the completed review assignment. Use the Lesson 16 plan and its new homework for the next session.
+- The latest submitted work is Lesson 16's sentence-pattern homework. Keep it intact as evidence and use only the three targeted feedback points in Lesson 17 rather than rereading every answer.
+- Deliver Lesson 17 as self-directed selection practice with familiar grammar. Fade tutor prompts while keeping the sentence builder available. The challenge comes from unlabeled, mixed messages and learner-initiated speaking.
+- Lesson 17 homework has 30 controlled items and a four-to-six-sentence message, spread across three sessions on different days. Keep references available. Partial keys show one third of each controlled level; five meta-line presses unlock all tutor answers without opening them.
+- Session 1 covers meaning, complete be location forms, and not any with have. Session 2 combines six mixed messages with three question-and-short-answer pairs addressed directly to Leo. Session 3 contains three single-error repairs, nine mixed messages, and an open message with student-chosen facts.
+- Compare correct first attempts, independent reference use, self-correction, and tutor prompting. Supported performance and immediate replay success are not delayed-retention scores. Begin the following lesson with a fresh short check before deciding when to resume many/a lot of.
+
+## Lesson 17 delivery notes (prepared)
+
+- Tutor timing: 4 minutes opening, 6 homework feedback, 8 contrasts and checking, 18 mixed oral practice, 6 reading, 15 speaking, 3 closing and homework. Keep timings off learner sections. Shorten extra grammar practice to protect speaking.
+- The four-item opening checks only familiar forms before matching homework feedback. Clarify the assignment and allow at most about four minutes. After a repeated difficulty, open the reference and teach with support rather than prolonging the check.
+- Explain why the targeted forms matter: a complete location statement needs be, a location question puts be before its subject, and a have negative uses do not/does not plus have in the course pattern. Preserve the requested message; the final mixed homework item was a question, not a statement with missing punctuation alone.
+- Use the three glove questions to contrast presence, a known item's location, and possession. Then contrast the mechanic's location, description, and usual workplace. A place phrase alone does not select the pattern. Accept valid alternatives and analyse their own complete frames.
+- The first three supported mixed items ask the learner to name his chosen pattern. The next six ask only for a complete sentence. Keep the reference available and let him find the row himself. Use general prompts before specific ones, allow processing time, and do not narrate every decision for him.
+- If meaning is unclear, clarify it. If selection is unclear, compare two complete frames. If selection is sound, repair only the faulty form. After a repeated difficulty, briefly revisit that contrast before a fresh mixed item. Use reasoning on selected contrasts or errors rather than every answer. The two oral error repairs come after construction practice.
+- Reading is a fresh short adaptation of steps 1 and 3 of the checked McKay guide: shade, preparation, selected supplies, and the pre-rinse. Shade and hose have checked American senses and remain glossed input. Imperatives, to help prevent, before clauses, and get your equipment ready are unassessed input. Accept choices, pointing, or Russian explanations after brief vocabulary help.
+- Speaking is the first full delivery of the prepared five-item car-wash gap. Both places already have a hose and shade, so the new reading words are not required for production. Model an unrelated exchange, check card ownership and the goal, allow preparation, and keep optional help available. Model can/bring phrases as whole expressions without assessing modal grammar.
+- The student's garage needs Leo's two buckets. Leo's garage needs the student's soap and two towels. Either plan works. After specific feedback and one or two useful repairs, change Leo's towels from none to two and replay with the same roles. Leo's garage now needs only soap; keeping the first plan is valid too.
+- Observe outcome, learner-initiated turns, understanding and repair, and familiar grammar separately. Accept relevant short answers and different natural wordings. The communication task does not require every pattern; controlled practice supplies those observations.
+- Homework Level 5 asks for the learner's question addressed to Leo and Leo's matching short answer. A valid have alternative to a presence question takes the corresponding I short answer. Optional some/any omissions, contractions, and grammatical no alternatives remain valid when the task does not explicitly require not any.
+- The message leaves facts and wording to the student. Assess whether Leo understands the proposed place, useful information, and question. Give selective familiar-grammar feedback without requiring any particular construction. Homework adds no reading passage or new quantifier.
+- Keep Lesson 17 and its input vocabulary marked prepared until delivery is confirmed. A later brief check, alongside self-directed mixed work, guides the next quantifier lesson. An isolated self-corrected slip is not a reason to postpone progression indefinitely.
+
+## Lesson 15 review homework (historical)
+
+The notes below describe the completed review assignment used before Lesson 16.
 
 - Assign the six supported levels across three sessions on different days: Levels 1-2, 3-4, then 5-6. These contain 18 items. Level 1 builds noun phrases; Level 2 supplies the be pattern; Levels 3-4 practise some/any and there-sentence noun forms and agreement; Levels 5-6 build complete action and there sentences with the route specified. Do Level 7 in a separate sitting: its 15 mixed items bring the total to 33. References stay available. No new vocabulary, new quantifiers, reading passage, or free message is assigned.
 - Every response format has a worked example and Russian clarification. Sample keys show one answer out of three in Levels 1-6 and five out of fifteen in Level 7; five meta-line presses reveal the rest for the tutor. The student can mark an unclear item with ? and move on. Check those items together rather than making homework another prolonged retrieval test.
@@ -54,7 +82,7 @@ The notes below describe the completed review assignment. Use the Lesson 16 plan
 - Revise the canonical sentence builder's initial choice when preparing that lesson; its current be/action table predates there is/are. Keep this detailed selection explanation for the live lesson. Levels 1-6 supply the route, while Level 7 provides evidence about choices without a named route; unknown reference use still limits claims about independent retrieval.
 - Keep an opening check brief, about 3-5 minutes at most. After a repeated difficulty, stop the no-reference check and teach with support. Completing the whole check is not an advancement requirement. Revisit fresh examples in later sessions before returning to many/a lot of; immediate success after an explanation is not retention evidence.
 
-## Lesson 16 delivery notes
+## Lesson 16 delivery notes (historical)
 
 - The goal is to choose a complete pattern from the intended message and keep its parts in place. This is targeted consolidation. Strong final noun forms and agreement do not call for another full plural/countability lesson. Unknown resource use prevents treating the submitted answers as independent delayed retrieval.
 - Tutor timing: 4 minutes opening, 6 homework feedback, 15 explanation, 15 supported practice, 5 familiar reading, 12 speaking, 3 supported closing and homework. Keep timings off the learner page. The opening contains three familiar-format oral items. After a repeated difficulty, open the reference and teach; do not require completion of the check. Use its result to choose the amount of support, not to introduce many/a lot of.
@@ -68,7 +96,7 @@ The notes below describe the completed review assignment. Use the Lesson 16 plan
 - Speaking reuses the prepared but uncompleted five-item car-wash cards. Five meta-line presses reveal Leo's card and tutor notes without opening them. Model an unrelated exchange, check card ownership and the task goal, allow preparation, and keep optional help visible. Model We can use ... / I can bring ... as whole phrases if needed; do not assess modal construction.
 - In speaking, let the learner choose questions and initiate turns. Either garage works: Leo brings two buckets to the student's garage; the student brings soap and two towels to Leo's. Give a specific positive observation and one or two useful corrections, then change Leo's towels from none to two and replay with the same roles. Assess outcome, interaction, intelligibility and repair, and familiar forms separately. Requiring all three patterns would turn the exchange into another grammar drill.
 - The new homework has 30 items: six supported levels of three items, then a 12-item mixed section. Sessions 1-3 cover meanings and complete subjects, absence and questions, then construction and one-error repair. Do the mixed section separately, with references available. Sample keys show about one third; five meta-line presses reveal all answers. There is no navigation strip on homework or references.
-- Keep the completed Lesson 15 homework intact as evidence. Record Lesson 16 as prepared until delivery is confirmed. Begin the following session with a short fresh retrieval check of these familiar patterns before deciding when to resume quantifiers.
+- Keep the completed Lesson 15 homework intact as evidence. Lesson 16 delivery is now confirmed, with regular prompting and unfinished speaking; use the current state and Lesson 17 guidance above for progression decisions.
 
 ## Original Lesson 15 plan (deferred)
 
@@ -215,7 +243,7 @@ The notes below describe the completed review assignment. Use the Lesson 16 plan
 
 ## Course sequence
 
-Current priority after the submitted Lesson 15 review: deliver Lesson 16's purpose-based sentence-pattern consolidation. Many/a lot of is deferred until the choice and supporting forms are stable in later retrieval.
+Current priority after Lesson 16: deliver Lesson 17's mixed sentence practice with fewer tutor prompts and a protected speaking exchange. Many/a lot of remains deferred until later retrieval and self-directed construction support the next step.
 
 Original progression:
 
