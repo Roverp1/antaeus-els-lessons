@@ -214,7 +214,7 @@ Only the review, homework feedback, and drying-car reading were completed. Many/
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
 | `many` | quantifier: a large number with a plural countable noun | Lesson 15 | prepared | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); common in questions and negatives, also possible in positives |
-| `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 15 | prepared | plural countable or uncountable noun; all three words stay together; noun controls is/are |
+| `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 18 (planned) | prepared | deferred from Lesson 15; plural countable or uncountable noun; all three words stay together; noun controls is/are in there sentences |
 | `not many / not a lot of` | negative quantity expressions: a number or amount is not large | Lesson 15 | prepared | do not explicitly state zero; zero remains possible |
 | `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; reading exposure, recall unverified |
 | `dry` | verb: remove water or make something no longer wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/dry), US /draɪ/, A2; `dry the car` = `вытереть машину насухо`; reading exposure, not independently assessed |
@@ -230,9 +230,9 @@ Only the review, homework feedback, and drying-car reading were completed. Many/
 
 Lesson 16 was taught with regular tutor prompting and its homework was submitted. It added no active content vocabulary. Final homework uses of equipment, oil, soap, bucket, sponge, and appointment are appropriate in their contexts; first attempts and reference use are unknown. The earlier entries translation came from an ambiguous Russian prompt and did not establish that the service sense was forgotten. The speaking task was not completed, so bring and can chunks remain prepared. The metalinguistic label pattern is defined in `GLOSSARY.md`.
 
-## Lesson 17: prepared self-directed selection
+## Lesson 17: self-directed selection
 
-Lesson 17 and its homework are prepared, not taught or assigned. Controlled practice uses familiar vocabulary, with towel help available. The reading adds two glossed content words and a preparation expression as input only. Their appearance in the material does not establish learning or independent use.
+Lesson 17 was taught and the controlled homework was submitted. The final answers use the familiar garage nouns in context; reference use and first attempts are unknown. Reading and speaking delivery were not reported, so the glossed reading entries below and the speaking chunks remain prepared.
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |

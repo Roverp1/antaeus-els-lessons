@@ -4,7 +4,7 @@ Student-specific state and course conventions. Read this file before creating or
 
 ## Current course state
 
-- Lessons 1-14 are complete. Lesson 15 was used for review and reading; its new grammar was deferred. Lesson 16 was taught with regular tutor prompting, and its speaking task was not completed. Lesson 17 is prepared.
+- Lessons 1-14 are complete. Lesson 15 was used for review and reading; its new grammar was deferred. Lesson 16 was taught with regular tutor prompting. Lesson 17 was taught, and the tutor reports better pattern selection. Lesson 18 is prepared.
 - Lesson 3 taught present `to be`: positive, negative, question, and short-answer forms. Its material is archived under `legacy/`.
 - Lesson 4 (`lessons/0002-review-and-present-simple-positive.html`) taught positive action verbs and the distinction between `to be` and action verbs.
 - Lesson 5 (`lessons/0003-subjects-and-present-simple-negatives.html`) taught complete subjects and present-simple action negatives. The full lesson was completed, including the reading section and `sometimes`.
@@ -43,17 +43,22 @@ Student-specific state and course conventions. Read this file before creating or
 - Lesson 16 homework (`exercises/0013-sentence-pattern-practice.html`) was submitted. Levels 1, 2, 4, 5, and 6 match the intended meanings and taught forms. The first two Level 3 absence rewrites are correct. For `The owner has not any tools`, practise the course's everyday American-English `The owner does not have any tools` pattern without introducing a possession-have variation lesson.
 - The 12 mixed answers contain ten complete sentences that keep the requested messages. Item 4, `Buckets in the car`, needs `The buckets are in the car`. Item 12, `Equipment in the office`, requested a question: `Is the equipment in the office?` Both omit be in a location pattern, while descriptions and agreement are correct elsewhere. This does not establish a general agreement problem.
 - Accept `Is he free?`, optional some/any omissions, and `Does Mia have the equipment?` in the submitted contexts. The scheduled wording in the appointments answer is grammatical but does not establish independent passive control. Homework reference use, first attempts, and correction sources remain unknown.
-- Lesson 17 (`lessons/0015-choose-and-complete-the-sentence.html`) and its homework (`exercises/0014-independent-sentence-pattern-practice.html`) are prepared, not taught. The canonical sentence builder now includes a final check for complete location sentences and the basic verb after do/does. Many/a lot of remains deferred.
+- Lesson 17 (`lessons/0015-choose-and-complete-the-sentence.html`) was taught. The tutor reports that the student still struggled at times but chose the grammar noticeably better. First-attempt counts, the amount of prompting, and reading and speaking outcomes are unknown.
+- The Lesson 17 homework (`exercises/0014-independent-sentence-pattern-practice.html`) was submitted through Z.7. Z.1-4 and Z.6 match the intended meanings and forms. Z.2's full sentences instead of gap words are a response-format difference. The time phrase in Z.4.3 and omitted optional any in Z.4.6 are grammatical.
+- In Z.5, all three questions and two short-answer forms are correct. Item 3 needs `Yes, they are` to answer a question about the known gloves. The missing comma after `No` in item 1 is a punctuation fix.
+- The mixed Z.7 keeps be in the two known-item location answers. Repair item 5 to `The mechanics do not have (any) water`; compare the correct plural helper in Z.3.2. In item 9, keep the chosen there pattern and say `There are no tools in the bag` or `There are not any tools in the bag`. Check `The are` in item 3 before judging whether it is spelling or a dropped form; `busey` in item 4 is spelling. Reference use, first attempts, and earlier corrections are unknown. No Z.8 response was included.
+- Lesson 18 (`lessons/0016-a-lot-of.html`) introduces only a lot of, using the new `reference/0009-a-lot-of.html` and `exercises/0015-a-lot-of-and-sentence-practice.html`. The lesson and its homework are prepared. Many and negative large-quantity forms remain deferred.
 
 ## Current homework and next lesson
 
-- The latest submitted work is Lesson 16's sentence-pattern homework. Keep it intact as evidence and use only the three targeted feedback points in Lesson 17 rather than rereading every answer.
-- Deliver Lesson 17 as self-directed selection practice with familiar grammar. Fade tutor prompts while keeping the sentence builder available. The challenge comes from unlabeled, mixed messages and learner-initiated speaking.
-- Lesson 17 homework has 30 controlled items and a four-to-six-sentence message, spread across three sessions on different days. Keep references available. Partial keys show one third of each controlled level; five meta-line presses unlock all tutor answers without opening them.
-- Session 1 covers meaning, complete be location forms, and not any with have. Session 2 combines six mixed messages with three question-and-short-answer pairs addressed directly to Leo. Session 3 contains three single-error repairs, nine mixed messages, and an open message with student-chosen facts.
-- Compare correct first attempts, independent reference use, self-correction, and tutor prompting. Supported performance and immediate replay success are not delayed-retention scores. Begin the following lesson with a fresh short check before deciding when to resume many/a lot of.
+- Lesson 18 starts with five fresh familiar prompts before homework feedback. At about four complete answers without cues, including a clear contrast between the two towel questions, go straight on. If a difficulty repeats, open the guide, repair one missed contrast, and supply the there frames for a lot of if needed. If the familiar forms are still difficult with support, stop adding grammar and keep the speaking task.
+- Tutor timing: 5 minutes opening, 7 feedback, 8 new phrase, 12 mixed practice, 5 reading, 18 speaking, 5 closing and homework. The feedback praises an intact location sentence and repairs the short reply, plural do not, and the expression of zero. Check spelling separately.
+- A lot of means a large number or amount. Contrast it with some and keep all three words together. Build the noun phrase first. For there sentences, the noun after of controls is/are. Start with statements for the two noun types, with the reference open. Use a there question and a have statement as transfer if the learner can build both types of report. The question word order and have forms are familiar; no negative a lot of contrast is assigned.
+- Use short mixed oral turns and let the student find the reference row himself. The reading reuses Lesson 17's sourced car-wash passage, with two quick questions leading into the garage choice. There is no new active content vocabulary. The refreshed speaking cards make either garage workable. In round two, Leo gains two buckets and no longer needs anything brought to his garage. Keep the cards private and the help visible.
+- Homework has 21 items across three days: noun phrases and there reports; familiar question/have transfer and short replies; error repair and a mixed set. Five meta-line presses unlock the full keys. Assign Level 3 and mixed item 4 if both transfer frames were practised. If only reports were taught, skip those items. If no new phrase was taught, use Levels 4-5 and mixed items 2, 3, 5, and 6.
+- Begin Lesson 19 with fresh examples of a lot of for both noun types if it was taught, plus short replies. Track first attempts, self-correction, and prompts. The supported closing does not establish delayed recall.
 
-## Lesson 17 delivery notes (prepared)
+## Lesson 17 delivery notes (historical plan)
 
 - Tutor timing: 4 minutes opening, 6 homework feedback, 8 contrasts and checking, 18 mixed oral practice, 6 reading, 15 speaking, 3 closing and homework. Keep timings off learner sections. Shorten extra grammar practice to protect speaking.
 - The four-item opening checks only familiar forms before matching homework feedback. Clarify the assignment and allow at most about four minutes. After a repeated difficulty, open the reference and teach with support rather than prolonging the check.
@@ -67,7 +72,7 @@ Student-specific state and course conventions. Read this file before creating or
 - Observe outcome, learner-initiated turns, understanding and repair, and familiar grammar separately. Accept relevant short answers and different natural wordings. The communication task does not require every pattern; controlled practice supplies those observations.
 - Homework Level 5 asks for the learner's question addressed to Leo and Leo's matching short answer. A valid have alternative to a presence question takes the corresponding I short answer. Optional some/any omissions, contractions, and grammatical no alternatives remain valid when the task does not explicitly require not any.
 - The message leaves facts and wording to the student. Assess whether Leo understands the proposed place, useful information, and question. Give selective familiar-grammar feedback without requiring any particular construction. Homework adds no reading passage or new quantifier.
-- Keep Lesson 17 and its input vocabulary marked prepared until delivery is confirmed. A later brief check, alongside self-directed mixed work, guides the next quantifier lesson. An isolated self-corrected slip is not a reason to postpone progression indefinitely.
+- The plan called for a later brief check alongside self-directed mixed work. An isolated self-corrected slip is not a reason to postpone progression indefinitely. Reading and speaking delivery were not reported.
 
 ## Lesson 15 review homework (historical)
 
@@ -243,7 +248,7 @@ The notes below describe the completed review assignment used before Lesson 16.
 
 ## Course sequence
 
-Current priority after Lesson 16: deliver Lesson 17's mixed sentence practice with fewer tutor prompts and a protected speaking exchange. Many/a lot of remains deferred until later retrieval and self-directed construction support the next step.
+Current priority after Lesson 17: teach a lot of in familiar patterns and practise the earlier grammar in short mixed turns and a speaking exchange. Leave many for a later lesson.
 
 Original progression:
 
