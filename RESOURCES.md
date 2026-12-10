@@ -23,6 +23,7 @@ Trusted sources for grammar decisions and lesson design. English File provides t
 - [Cambridge Grammar: Much, many, a lot of, lots of](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers)
   Read the noun sections before preparing Lesson 15. Many takes plural countable nouns; a lot of takes plural countable and uncountable nouns and works in statements, questions, and negatives. Prefer a lot of in ordinary positive examples while accepting grammatical positive many. Much, quantity wh-questions, and degree expressions remain outside this lesson's assessed scope.
   Lesson 18 uses the examples of a lot of before a noun. Teach the whole phrase with plural countable and uncountable nouns; review agreement in there sentences. The new practice is limited to this one quantifier, first in reports and then in a familiar question or have statement.
+  Checked directly again on December 6, 2026, while planning Lesson 19. Its core many examples use plural countable nouns in familiar there and have questions. Both many and a lot of are grammatical in plural questions. The optional not many contrast says the number is not large and permits zero; not any explicitly reports zero. Quantity wh-questions and negative a lot of remain outside the new assigned scope.
 - [Cambridge Grammar: There is, there's and there are](https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-s-and-there-are)
   Reference for expressing existence with singular and plural noun phrases.
 - [Cambridge Grammar: No, none and none of](https://dictionary.cambridge.org/grammar/british-grammar/no-none-and-none-of)
@@ -66,6 +67,7 @@ Trusted sources for grammar decisions and lesson design. English File provides t
   The accessible source instructions were read again before Lesson 16. It revisits the existing Lesson 14 adaptation of steps 1, 4, and 5 without inventing events or turning advice into a story. Familiarity is deliberate; this repeat reading is not a fresh comprehension score. All newly written instructions, examples, keys, and tutor guidance follow the humanizer rules.
   The byline, dates, and complete numbered source instructions were checked directly on November 15, 2026, before creating Lesson 17. Its fresh short passage adapts step 1's shade, water-spot prevention, and selected supplies, followed by step 3's pre-rinse. It preserves advice and source order; it is not an invented event or an exhaustive materials list. Shade and hose are glossed input, and the preparation expression remains unassessed. The passage and surrounding prose were reviewed with humanizer active.
   Lesson 18 reuses that same adaptation to recall the supplies and the order of rinsing and washing. The new comprehension prompts allow pointing or Russian answers. There is no new passage or active vocabulary list.
+  A research subagent read the accessible byline, publication/update dates, and numbered steps 4 to 6 again on December 6, 2026, before the Lesson 19 adaptation was written. The passage preserves the two bucket jobs, small washing areas, top-down order, frequent rinsing, keeping the car wet, and the gentle final rinse. It simplifies the source's washing mitt to the course's familiar sponge and remains credited advice, not a reported event. The reading and all new learner/tutor prose were written with humanizer active. Comprehension concerns the water bucket and water/soap spots; imperatives, for rinsing, before clauses, and give the car a final rinse remain supported input.
 
 ## Lesson 14 vocabulary checks
 
@@ -85,6 +87,11 @@ Trusted sources for grammar decisions and lesson design. English File provides t
 
 - [Cambridge Essential American English: shade](https://dictionary.cambridge.org/dictionary/essential-american-english/shade) and [hose](https://dictionary.cambridge.org/dictionary/essential-american-english/hose)
   Checked November 15, 2026: the no-direct-sunlight noun sense, US /ʃeɪd/, and water-carrying tube sense, US /hoʊz/. The lesson glosses both and does not require their production. Other senses on the dictionary pages are outside the lesson.
+
+## Lesson 19 vocabulary checks
+
+- [Cambridge: rinse](https://dictionary.cambridge.org/us/dictionary/english/rinse) and [Essential American English: final](https://dictionary.cambridge.org/dictionary/essential-american-english/final)
+  Checked December 6, 2026: the countable washing-process noun rinse, US /rɪns/, and its give something a rinse example; final in the A2 last sense, US /ˈfɑɪ·nəl/. The combined phrase give the car a final rinse is glossed reading input. The familiar verb rinse was checked again too. No noun/verb contrast or new active vocabulary test is assigned.
 
 ## Speaking design and delivery
 

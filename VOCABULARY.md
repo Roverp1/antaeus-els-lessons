@@ -213,10 +213,11 @@ Only the review, homework feedback, and drying-car reading were completed. Many/
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
-| `many` | quantifier: a large number with a plural countable noun | Lesson 15 | prepared | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); common in questions and negatives, also possible in positives |
-| `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 18 (planned) | prepared | deferred from Lesson 15; plural countable or uncountable noun; all three words stay together; noun controls is/are in there sentences |
-| `not many / not a lot of` | negative quantity expressions: a number or amount is not large | Lesson 15 | prepared | do not explicitly state zero; zero remains possible |
-| `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; reading exposure, recall unverified |
+| `many` | quantifier: a large number with a plural countable noun | Lesson 19 (planned) | prepared | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); deferred from Lesson 15; a blank Lesson 18 note does not confirm teaching; core Lesson 19 questions use plural nouns; positive use is also grammatical |
+| `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 18 | practiced | final homework phrases, plural and uncountable reports, there questions, and have statements correct; first attempts and reference use unknown; no independent-retention claim |
+| `not many` | negative quantity expression: a number is not large | Lesson 19 optional (planned) | prepared | conditional extension with there negatives; does not explicitly state zero, but zero remains possible |
+| `not a lot of` | negative quantity expression: a number or amount is not large | Lesson 15 (deferred) | prepared | not part of Lesson 19's assigned new grammar; zero remains possible |
+| `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | practiced | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; correct final plural and sentence uses in Lesson 18 homework; independent meaning recall unverified |
 | `dry` | verb: remove water or make something no longer wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/dry), US /draɪ/, A2; `dry the car` = `вытереть машину насухо`; reading exposure, not independently assessed |
 | `a microfiber towel` | noun phrase: a towel made of very fine synthetic fibers | Lesson 15 reading | introduced | `полотенце из микрофибры`; supported reading input |
 | `do not press hard` | expression: avoid using strong pressure | Lesson 15 reading | introduced | `не нажимайте сильно`; supported reading input |
@@ -232,13 +233,25 @@ Lesson 16 was taught with regular tutor prompting and its homework was submitted
 
 ## Lesson 17: self-directed selection
 
-Lesson 17 was taught and the controlled homework was submitted. The final answers use the familiar garage nouns in context; reference use and first attempts are unknown. Reading and speaking delivery were not reported, so the glossed reading entries below and the speaking chunks remain prepared.
+Lesson 17 was taught and the controlled homework was submitted. The final answers use the familiar garage nouns in context; reference use and first attempts are unknown. Lesson 17 reading and speaking delivery were not reported. The reading below was reused and completed in Lesson 18, confirming input exposure for these entries; comprehension and independent recall remain unreported. The speaking chunks remain prepared because the task was not reached.
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
-| `shade / in the shade` | uncountable noun and phrase: a place protected from direct sunlight | Lesson 17 reading | prepared | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/shade), US /ʃeɪd/, B1; `тень / в тени`; glossed reading input, not assessed production |
-| `hose` | countable noun: a flexible tube used to carry water | Lesson 17 reading | prepared | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/hose), US /hoʊz/; `шланг для воды`; glossed reading input; both speaking locations already have one |
-| `get your equipment ready` | expression: prepare the things needed for the activity | Lesson 17 reading | prepared | `подготовьте оборудование`; equipment and ready are familiar, while the complete preparation expression is supported input |
+| `shade / in the shade` | uncountable noun and phrase: a place protected from direct sunlight | Lesson 18 reading (confirmed) | introduced | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/shade), US /ʃeɪd/, B1; `тень / в тени`; prepared for Lesson 17 and reused in the completed Lesson 18 reading; input only |
+| `hose` | countable noun: a flexible tube used to carry water | Lesson 18 reading (confirmed) | introduced | [Cambridge Essential American](https://dictionary.cambridge.org/dictionary/essential-american-english/hose), US /hoʊz/; `шланг для воды`; present in the notes and completed reading; clarify the uncertain houls entry from the original; no independent production claim |
+| `get your equipment ready` | expression: prepare the things needed for the activity | Lesson 18 reading (confirmed) | introduced | `подготовьте оборудование`; completed reading supplies exposure; comprehension and independent recall unknown |
+
+## Lesson 18: a lot of and familiar sentence patterns
+
+The tutor estimates about 70% independent sentence construction across the live lesson. The completed homework uses a lot of correctly with both noun types, in there questions, and with have. The final mixed work also uses familiar nouns correctly. Reference use, first attempts, and earlier corrections are unknown. Rinse, before, and spots appear in the notes, but incomplete translations do not establish failed recall. Check these meanings briefly in context rather than adding a separate vocabulary test. Speaking was not reached, so bring and the can chunks remain prepared.
+
+## Lesson 19: many questions and final-rinse reading (prepared)
+
+The core grammar is many with plural countable nouns in familiar questions. Not many is optional and remains prepared until delivery is confirmed. There is no new active content-vocabulary set; the reading recycles familiar washing expressions and glosses the phrase below as input only.
+
+| Entry | Sense and part of speech | First introduced | Status | Notes |
+| ----- | ------------------------ | ---------------- | ------ | ----- |
+| `give the car a final rinse / a final rinse` | expression and countable noun phrase: wash the remaining soap off the car with water at the end | Lesson 19 reading (planned) | prepared | [Cambridge: rinse](https://dictionary.cambridge.org/us/dictionary/english/rinse), US /rɪns/, washing-process noun and give something a rinse example; [final](https://dictionary.cambridge.org/dictionary/essential-american-english/final), A2 last sense, US /ˈfɑɪ·nəl/; `последнее ополаскивание`; supported phrase, no noun/verb contrast lesson |
 
 ## School vocabulary inventory
 

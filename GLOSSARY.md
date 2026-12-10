@@ -111,22 +111,24 @@ Refers to an unspecified amount or number: `some oil`, `some tools`. It does not
 Asks whether an amount or any items are available, or occurs with `not` to report absence: `Is there any oil?`; `There are not any tools`. In these patterns, use an uncountable noun or a plural countable noun.
 _Avoid_: One fixed translation for every use of `any`, or saying `any` makes a sentence negative by itself.
 
+**`a lot of`**:
+A large number or amount, introduced in Lesson 18 before plural countable or uncountable nouns: `a lot of tools`, `a lot of equipment`. It works in statements, questions, and negatives; Lesson 18 practised reports, questions, and have statements. The following noun controls agreement in there sentences.
+_Avoid_: Dropping `a` or `of`, or choosing singular agreement just because `lot` is singular.
+
 ## Sentence patterns
 
 **Pattern (course label)**:
 A way of arranging words to express a message, introduced in Lesson 16. The course compares there is/are, named subject + be, and familiar action-verb patterns, all in present simple. Several patterns can sometimes express related information; choose a complete frame and preserve the intended meaning.
 _Avoid_: Treating these as three separate tenses or as an exhaustive classification of English clauses.
 
-## Deferred terms: many and a lot of
+## Prepared terms: many and negative quantities
 
 **`many`**:
 A large number, used before plural countable nouns: `many tools`, `many appointments`. It is common in questions and negatives and is also possible in positive statements.
 _Avoid_: `many equipment`, or treating many as restricted to questions and negatives.
 
-**`a lot of`**:
-A large number or amount, used before plural countable or uncountable nouns: `a lot of tools`, `a lot of equipment`. It works in statements, questions, and negatives; the following noun controls agreement in there sentences.
-_Avoid_: Dropping `a` or `of`, or choosing singular agreement just because `lot` is singular.
-
 **`not many` / `not a lot of`**:
 Say that a number or amount is not large. Unlike `not any`, they do not explicitly report zero; zero is still a possible quantity.
 _Avoid_: Teaching them as necessarily meaning that some are present.
+
+Lesson 19 prepares many in familiar there and have questions, with not many as an optional there-negative extension. Not a lot of remains deferred. None is recorded as taught until delivery is confirmed.
