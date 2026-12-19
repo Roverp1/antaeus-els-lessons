@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">Two blue protective gloves, each with five fingers</title>
+  <defs>
+    <path id="glove" d="M16 150l1-38-11-28c-4-10 8-14 13-5l8 13V38c0-11 13-11 13 0v35-48c0-11 13-11 13 0v48-42c0-11 13-11 13 0v45-31c0-10 13-10 13 0v49c0 11-11 24-12 37v19z"/>
+  </defs>
+  <g fill="#a8d1e6" stroke="#182230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#glove" transform="translate(24 5) rotate(-8 45 90)"/>
+    <use href="#glove" transform="translate(217 9) scale(-1 1) rotate(-8 45 90)"/>
+    <path d="M44 145l53 7m48 3l51-7" fill="none" stroke="#5081a1"/>
+  </g>
+</svg>

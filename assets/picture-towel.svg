@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">A folded striped towel with a hanging cloth edge</title>
+  <g stroke="#182230" stroke-width="3" stroke-linejoin="round">
+    <path d="M42 35h153v106H45z" fill="#fcf3dd"/>
+    <path d="M42 35c14-10 33-10 47-3l112 7v107H89c-15-9-33-9-47-1z" fill="#fcf3dd"/>
+    <path d="M89 32c-11 19-9 85 0 114" fill="none" stroke="#b6a78b"/>
+    <path d="M43 111c16-8 32-8 44 0h114v11H87c-14-7-28-7-44 0z" fill="#5992af" stroke="none"/>
+    <path d="M43 129c16-8 32-8 44 0h114v6H87c-14-7-28-7-44 0z" fill="#5992af" stroke="none"/>
+    <path d="M94 147v11m13-11v11m13-11v11m13-11v11m13-11v11m13-11v11m13-11v11m13-11v11m13-11v11" stroke="#b6a78b"/>
+    <path d="M105 53h73M107 67h67" stroke="#e1d4b8" stroke-width="2"/>
+  </g>
+</svg>

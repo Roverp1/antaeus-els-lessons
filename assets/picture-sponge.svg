@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">A porous yellow cleaning sponge with a green scrubbing surface</title>
+  <g stroke="#182230" stroke-width="3" stroke-linejoin="round">
+    <path d="M36 67l125-29 44 26-125 33z" fill="#5b8064"/>
+    <path d="M36 67l44 30v49l-44-31z" fill="#e9b957"/>
+    <path d="M80 97l125-33v48L80 146z" fill="#f6d47f"/>
+    <path d="M36 78l44 29 125-33" fill="none" stroke="#3f5b48"/>
+  </g>
+  <g fill="#c2913b">
+    <ellipse cx="103" cy="116" rx="5" ry="4"/>
+    <ellipse cx="124" cy="108" rx="3" ry="3"/>
+    <ellipse cx="145" cy="122" rx="4" ry="3"/>
+    <ellipse cx="167" cy="104" rx="5" ry="4"/>
+    <ellipse cx="189" cy="89" rx="3" ry="3"/>
+    <ellipse cx="96" cy="133" rx="3" ry="2"/>
+    <ellipse cx="178" cy="118" rx="3" ry="2"/>
+    <ellipse cx="57" cy="109" rx="3" ry="5"/>
+  </g>
+  <g stroke="#a1bba4" stroke-width="2">
+    <path d="M63 63l29 18m0-26l29 18m0-25l29 18m0-25l29 18"/>
+  </g>
+</svg>

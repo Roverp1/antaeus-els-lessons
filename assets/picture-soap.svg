@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">Soap in a dish with bubbles around it</title>
+  <g stroke="#182230" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="116" cy="132" rx="89" ry="24" fill="#edf1f5"/>
+    <path d="M36 113c-9-13 3-32 19-36l98-16c20-3 40 7 42 21l2 27c0 14-13 24-30 27l-99 15c-16 2-31-5-32-17z" fill="#f0c7ba"/>
+    <path d="M36 113c9 12 23 14 39 12l99-16c13-2 21-10 21-20" fill="none" stroke="#b27968"/>
+    <ellipse cx="115" cy="93" rx="37" ry="12" transform="rotate(-9 115 93)" fill="#f9e3da" stroke="#b27968"/>
+    <g fill="#fdfcf8" stroke="#7399b5">
+      <circle cx="58" cy="49" r="13"/>
+      <circle cx="85" cy="34" r="8"/>
+      <circle cx="176" cy="43" r="15"/>
+      <circle cx="202" cy="62" r="7"/>
+    </g>
+  </g>
+</svg>

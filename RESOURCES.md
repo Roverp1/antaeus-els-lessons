@@ -4,8 +4,8 @@ Trusted sources for grammar decisions and lesson design. English File provides t
 
 ## Knowledge
 
-- [Book: _English File Elementary_ (4th ed.) - Oxford University Press](https://elt.oup.com/catalogue/items/global/teenagers/english_file/9780194031153)
-  Canonical grammar progression. Current route: `to be` -> present-simple actions and questions -> `there is/are` -> plurals and countability -> quantifiers.
+- [Book: _English File Elementary_ (4th ed.) - Oxford University Press](https://www.oup.com.au/books/english-language-teaching/adult-courses/9780194031592)
+  Canonical syllabus spine, adapted to the student's prerequisites. Student's Book with Online Practice ISBN 9780194031592. The local Teacher's Guide is the 2019 fourth edition, ISBN 9780194032827. Its custom quantifier route preceded several earlier coursebook units; backfill question words, can/cannot, and present continuous before moving to past forms.
 - [Book: _Cambridge Grammar of English_ - Carter and McCarthy](https://www.cambridge.org/gb/english/catalog/grammar-vocabulary-and-pronunciation/cambridge-grammar-english/)
   Reference for grammar decisions when the elementary syllabus is too compressed. Use for form and usage checks, not as the student lesson text.
 - [Cambridge Dictionary](https://dictionary.cambridge.org/)
@@ -112,6 +112,36 @@ Trusted sources for grammar decisions and lesson design. English File provides t
 - [British Council: Error correction](https://www.teachingenglish.org.uk/professional-development/teachers/assessing-learning/error-correction) and [Li, Ou, and Lee (2025): The timing of corrective feedback in second language learning](https://www.cambridge.org/core/journals/language-teaching/article/timing-of-corrective-feedback-in-second-language-learning/0E8856852D0183E9DD91EDB4C249E245)
   The teacher guidance links correction choices to the activity aim. The research synthesis's accessible discussion reports advantages for immediate oral feedback in many studies, with variation in findings and definitions. Avoid an always-delay rule. Clarify misunderstandings immediately, use brief form feedback when helpful, and follow between-round correction with another opportunity to speak.
 
+## Local books: Lesson 20 selections
+
+- _English File Elementary Teacher's Guide_, fourth edition (2019), local PDF in `books/`.
+  Checked directly: printed p. 241 / PDF p. 243, **9A Communicative: Shopping list**. Learners ask Do we need any ...?, listen to the other person's stock information, and record what is needed. Lesson 20 adapts the pair task to one tutor and one learner, three familiar car-wash items, then a role switch with new stock. No course audio is needed. The 8B script 8.11 on printed p. 109 / PDF p. 111 remains a possible later live-listening resource, but the prepared Lesson 20 uses the new reader instead.
+- _Grammar Practice Activities_, Penny Ur, first edition (1988), local PDF in `books/`.
+  Verified printed pp. 90-91 / PDF pp. 100-101, **8.5 Shopping**: buyers ask about sellers' concealed stock; beginners can use set dialogue and shorter lists. Supports Lesson 20's small private-information exchange. The actual local page offset is ten, not fourteen. The book's larger **8.3 Kim's game**, printed p. 89 / PDF p. 99, was considered but replaced with visible-picture naming so memory for an inventory does not obscure word retrieval.
+- [Priscilla Osborne: _Teaching English One to One_, second edition (2019)](https://pavpub.com/pavilion-elt/teaching-english/teaching-english-one-to-one).
+  ISBN 9781912755660; local searchable scan in `books/`. Read printed pp. 93-96 / PDF pp. 95-98: vocabulary recycling and storage. The text distinguishes basic meaning recall from the harder demand of making a sentence, and suggests reuse in relevant model sentences. Lesson 20 uses word recognition, naming, short phrases, and later communication; it does not force a full sentence for every vocabulary picture.
+- [Judit Kormos and Anne Margaret Smith: _Teaching Languages to Students with Specific Learning Differences_](https://www.multilingualmatters.co.uk/page/detail/?k=9781800418622).
+  The linked publisher page is for the newer second edition; the local PDF is the **2012 first edition**, paperback ISBN 9781847696199. Use the local edition's printed pp. 132-140 / PDF pp. 144-152, not the second edition's page numbers. Read its vocabulary, grammar, reading, listening, and speaking guidance. It supports cumulative practice, short motivating texts with brief lexical preparation, choice about reading aloud, and clear task models. The first listen should not require simultaneous writing. Adapt to this learner's observed needs; do not assume every listed difficulty applies to him.
+- [John Escott: _Girl on a Motorcycle_, Oxford Bookworms Starter](https://www.oup.es/girl-on-a-motorcycle/).
+  The publisher lists American English, A1, and 1,300 words. The supplied 32-page scan has ISBN **0-19-423174-7** on its back cover. Checked the actual text and illustrations at printed p. 1 / PDF p. 2 (**Is there a motel?**) and printed p. 2 / PDF p. 3 (**Give me the money!**). Lesson 20 transcribes these original sections, repairs OCR spacing, normalizes typography, and crops only their illustrations. It does not invent an adaptation or convert events into routines. The tutor reads the first section and the student reads the second, with shorter shared reading if necessary. Comprehension uses gist and familiar yes-no questions; continuous forms, commands, want to, and longer expressions are supported input. Story vocabulary remains prepared until delivery is reported.
+
+### Reader word checks
+
+- [Cambridge: motel](https://dictionary.cambridge.org/us/dictionary/english/motel), [arrive](https://dictionary.cambridge.org/us/dictionary/english/arrive), [across](https://dictionary.cambridge.org/dictionary/english/across), and [get off](https://dictionary.cambridge.org/us/dictionary/english/get-off).
+  Checked the roadside-hotel, arrival, opposite-bank, and leaving-public-transport senses. These support the first section's glosses, without teaching the full continuous, infinitive, or phrasal-verb systems.
+- [Cambridge: robber](https://dictionary.cambridge.org/us/dictionary/english/robber), [security guard](https://dictionary.cambridge.org/us/dictionary/english/security-guard), [gun](https://dictionary.cambridge.org/us/dictionary/english/gun), and [robbery](https://dictionary.cambridge.org/us/dictionary/english/robbery).
+  Checked the person, protective job, pictured weapon, and crime senses for the second section. Only three short glosses precede its first read; further help is available on demand.
+- [Cambridge: motorcycle](https://dictionary.cambridge.org/us/dictionary/english/motorcycle), [ride](https://dictionary.cambridge.org/us/dictionary/english/ride), [camera](https://dictionary.cambridge.org/us/dictionary/english/camera), and [blond](https://dictionary.cambridge.org/us/dictionary/english/blond).
+  Checked the vehicle, motorcycle movement, image-recording device, and light-colored-hair senses. These are glossed story input, not a new active word set or an independent grammar test.
+
+### Images and audio access
+
+- `assets/picture-{bucket,towel,sponge,gloves,soap}.svg` are original course illustrations, shared by Lesson 20 and its homework. `assets/reader-motel.png` and `assets/reader-robbery.png` are cropped illustrations from the two supplied reader pages. They load locally and require no image gathering by the tutor.
+- [Oxford English File Online Practice help](https://help.oxfordonlinepractice.com/students/?course=ef4e&title=English+File+4e).
+  The fourth edition's published resource route requires an Oxford ID and the relevant book access code; Resources includes downloadable material. A Teacher's Guide PDF does not establish access to that service. No full openly downloadable official set was confirmed, and no course audio has been downloaded into this workspace.
+- [Oxford audio-download help](https://elt.oup.com/download/help.html?cc=us&mode=hub&selLanguage=en).
+  For a reader purchased as an MP3 pack, the route uses the included access code. Girl on a Motorcycle MP3 pack ISBN 9780194620239 differs from the plain-reader edition. Lesson 20 works with live reading and the embedded excerpts, independently of audio access.
+
 ## Wisdom (Communities)
 
 - [r/EnglishLearning](https://www.reddit.com/r/EnglishLearning/)
@@ -119,5 +149,5 @@ Trusted sources for grammar decisions and lesson design. English File provides t
 
 ## Gaps
 
-- No paid English File student book is stored in the workspace. Use the syllabus as the sequence and verify detailed claims with Cambridge sources.
+- The English File Teacher's Guide and several teacher handbooks are available locally. A digital Student's Book and audio-access package have not been verified; the tutor has additional paperbacks. Check their editions and ISBNs before assigning unavailable page work or recordings.
 - No dyslexia specialist has reviewed the student's materials. Adapt to the barriers the student reports and recommend specialist input if global performance collapse repeats across well-rested sessions.

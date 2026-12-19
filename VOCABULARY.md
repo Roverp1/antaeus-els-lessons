@@ -213,9 +213,9 @@ Only the review, homework feedback, and drying-car reading were completed. Many/
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
-| `many` | quantifier: a large number with a plural countable noun | Lesson 19 (planned) | prepared | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); deferred from Lesson 15; a blank Lesson 18 note does not confirm teaching; core Lesson 19 questions use plural nouns; positive use is also grammatical |
+| `many` | quantifier: a large number with a plural countable noun | Lesson 19 | practiced | [Cambridge quantifiers](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers); submitted phrases and there/have questions correct; first attempts and reference use unknown; positive use is also grammatical |
 | `a lot of` | quantifier expression: a large amount or number before a noun | Lesson 18 | practiced | final homework phrases, plural and uncountable reports, there questions, and have statements correct; first attempts and reference use unknown; no independent-retention claim |
-| `not many` | negative quantity expression: a number is not large | Lesson 19 optional (planned) | prepared | conditional extension with there negatives; does not explicitly state zero, but zero remains possible |
+| `not many` | negative quantity expression: a number is not large | Lesson 19 optional homework | practiced | all three submitted there negatives correct; explanation and independent meaning recall unreported; does not explicitly state zero, but zero remains possible |
 | `not a lot of` | negative quantity expression: a number or amount is not large | Lesson 15 (deferred) | prepared | not part of Lesson 19's assigned new grammar; zero remains possible |
 | `towel` | countable noun: cloth used to dry someone or something wet | Lesson 15 | practiced | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/towel), American /ˈtaʊəl/, A2; `полотенце`; correct final plural and sentence uses in Lesson 18 homework; independent meaning recall unverified |
 | `dry` | verb: remove water or make something no longer wet | Lesson 15 | introduced | [Cambridge](https://dictionary.cambridge.org/dictionary/essential-american-english/dry), US /draɪ/, A2; `dry the car` = `вытереть машину насухо`; reading exposure, not independently assessed |
@@ -245,13 +245,37 @@ Lesson 17 was taught and the controlled homework was submitted. The final answer
 
 The tutor estimates about 70% independent sentence construction across the live lesson. The completed homework uses a lot of correctly with both noun types, in there questions, and with have. The final mixed work also uses familiar nouns correctly. Reference use, first attempts, and earlier corrections are unknown. Rinse, before, and spots appear in the notes, but incomplete translations do not establish failed recall. Check these meanings briefly in context rather than adding a separate vocabulary test. Speaking was not reached, so bring and the can chunks remain prepared.
 
-## Lesson 19: many questions and final-rinse reading (prepared)
+## Lesson 19: many questions and final-rinse reading
 
-The core grammar is many with plural countable nouns in familiar questions. Not many is optional and remains prepared until delivery is confirmed. There is no new active content-vocabulary set; the reading recycles familiar washing expressions and glosses the phrase below as input only.
+The lesson and submitted homework confirm practice of many in familiar questions and of optional not many negatives. The tutor reports frequent word forgetting but does not name every forgotten word. Correct final uses of bucket, towel, glove, soap, equipment, and sponge do not establish independent meaning recall. Delivery of the specific reading passage is not confirmed, so the phrase below remains prepared.
 
 | Entry | Sense and part of speech | First introduced | Status | Notes |
 | ----- | ------------------------ | ---------------- | ------ | ----- |
 | `give the car a final rinse / a final rinse` | expression and countable noun phrase: wash the remaining soap off the car with water at the end | Lesson 19 reading (planned) | prepared | [Cambridge: rinse](https://dictionary.cambridge.org/us/dictionary/english/rinse), US /rɪns/, washing-process noun and give something a rinse example; [final](https://dictionary.cambridge.org/dictionary/essential-american-english/final), A2 last sense, US /ˈfɑɪ·nəl/; `последнее ополаскивание`; supported phrase, no noun/verb contrast lesson |
+
+## Lesson 20: familiar questions and a reader trial (prepared)
+
+The five picture words are bucket, towel, sponge, gloves, and soap. These are familiar-word retrieval opportunities, not a new active set or a claim that all five were forgotten. The supplied reader's first two sections are original text with normalized OCR spacing. The following glosses are prepared input support; none is assigned for independent sentence construction or added automatically to the daily five flashcards.
+
+| Entry | Sense and part of speech | First introduced | Status | Notes |
+| ----- | ------------------------ | ---------------- | ------ | ----- |
+| `motel` | countable noun: a roadside hotel, usually with nearby parking | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/motel), US /moʊˈtel/; `мотель, придорожная гостиница` |
+| `arrive / arrives` | verb: reach a place after traveling | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/arrive), US /əˈraɪv/; `приезжать / приезжает` for the bus |
+| `across the river` | place phrase: on the river's other side | Lesson 20 reading (planned) | prepared | [Cambridge: across](https://dictionary.cambridge.org/dictionary/english/across), opposite-side sense; `на другой стороне реки` |
+| `is going across America by bus` | story expression: traveling through America on a bus | Lesson 20 reading (planned) | prepared | `едет по Америке на автобусе`; present continuous is input only |
+| `I want to stop here tonight` | story expression: wishing to stay here for the night | Lesson 20 reading (planned) | prepared | `я хочу остановиться здесь на ночь`; a different stop sense from stopping a vehicle; want to remains input only |
+| `tomorrow` | adverb: the day after today | Lesson 20 reading (planned) | prepared | `завтра`; source asks about a scheduled bus, without teaching future forms |
+| `gets off the bus` | verb phrase: leaves the bus | Lesson 20 reading (planned) | prepared | [Cambridge: get off](https://dictionary.cambridge.org/us/dictionary/english/get-off), transport sense; `выходит из автобуса`; whole-expression support, no phrasal-verb system |
+| `robber` | countable noun: a person who steals money or property | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/robber), US /ˈrɑː.bɚ/; `грабитель` |
+| `security guard` | countable noun phrase: a person employed to protect people, property, or transported money | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/security-guard); `охранник` |
+| `gun` | countable noun: a weapon used to shoot bullets | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/gun), weapon sense; `пистолет` for the pictured weapon |
+| `is robbing / robbery` | verb phrase and noun: taking property illegally / the crime | Lesson 20 reading (planned) | prepared | [Cambridge: robbery](https://dictionary.cambridge.org/us/dictionary/english/robbery), US /ˈrɑː.bɚ.i/; `грабит / ограбление`; no word-formation test |
+| `motorcycle` | countable noun: a two-wheeled motor vehicle | Lesson 20 reading (planned) | prepared | [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/motorcycle), US /ˈmoʊ.t̬ɚˌsaɪ.kəl/; `мотоцикл` |
+| `rides away` | verb phrase: leaves on the motorcycle | Lesson 20 reading (planned) | prepared | [Cambridge: ride](https://dictionary.cambridge.org/us/dictionary/english/ride), US /raɪd/, motorcycle sense; `уезжает на мотоцикле` in context |
+| `a camera is taking pictures` | story expression: a camera records images | Lesson 20 reading (planned) | prepared | [Cambridge: camera](https://dictionary.cambridge.org/us/dictionary/english/camera); `камера делает снимки`; continuous form is input only |
+| `the supermarket manager phones the police` | story expression: the store's manager calls the police | Lesson 20 reading (planned) | prepared | `менеджер супермаркета звонит в полицию`; phone as a verb is glossed, not tested as a newly learned word |
+| `long blond hair` | noun phrase: long light-colored hair | Lesson 20 reading (planned) | prepared | [Cambridge: blond](https://dictionary.cambridge.org/us/dictionary/english/blond), US /blɑːnd/; `длинные светлые волосы`; hair is not a new countability assignment |
+| `We don't know` | story expression: the speakers do not have that information | Lesson 20 reading (planned) | prepared | `мы не знаем`; contraction retained from the source; full forms remain the model in controlled work |
 
 ## School vocabulary inventory
 

@@ -522,6 +522,54 @@ table td {
   margin-top: 1.5rem;
 }
 
+.picture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.picture-grid figure {
+  min-width: 0;
+  margin: 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.picture-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.picture-grid figcaption {
+  text-align: center;
+  font-weight: 700;
+}
+
+.reader-illustration {
+  width: min(100%, 22rem);
+  margin: 1rem 0;
+}
+
+.reader-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.reader-extract {
+  max-width: 65ch;
+  margin: 1.25rem 0;
+  padding: 0.1rem 0 0.1rem 1.25rem;
+  border-left: 3px solid var(--rule-strong);
+}
+
+.tutor-guide {
+  border-left: 3px solid var(--rule-strong);
+}
+
 @media (max-width: 960px) {
   .review-card.correct { grid-column: span 12; }
   .review-card.off-task,
@@ -571,6 +619,11 @@ table td {
     max-width: 100%;
     overflow-x: auto;
   }
+
+  .question-meaning-table th,
+  .question-meaning-table td {
+    min-width: 11rem;
+  }
 }
 
 @media print {
@@ -596,7 +649,12 @@ table td {
   .check button,
   .feedback,
   .followup,
-  .course-nav { display: none; }
+  .course-nav,
+  .tutor-only { display: none !important; }
+  .picture-grid figure,
+  .reader-illustration,
+  .reader-extract p { break-inside: avoid; }
+  .reader-illustration { width: 6cm; }
   .goal,
   .grammar-note,
   .comparison,

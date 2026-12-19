@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">A bucket with a curved carrying handle</title>
+  <g stroke="#182230" stroke-width="4" stroke-linejoin="round">
+    <path d="M61 75V61a59 45 0 0 1 118 0v14" fill="none"/>
+    <path d="M46 66h148l-17 91c-2 12-112 12-114 0z" fill="#b9d8ee"/>
+    <ellipse cx="120" cy="66" rx="74" ry="15" fill="#edf5ff"/>
+    <path d="M78 86l10 65M163 87l-7 64" stroke="#7399b5" stroke-width="3"/>
+    <path d="M95 19h50" stroke-width="11" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -121,14 +121,14 @@ _Avoid_: Dropping `a` or `of`, or choosing singular agreement just because `lot`
 A way of arranging words to express a message, introduced in Lesson 16. The course compares there is/are, named subject + be, and familiar action-verb patterns, all in present simple. Several patterns can sometimes express related information; choose a complete frame and preserve the intended meaning.
 _Avoid_: Treating these as three separate tenses or as an exhaustive classification of English clauses.
 
-## Prepared terms: many and negative quantities
+## Number and amount
 
 **`many`**:
-A large number, used before plural countable nouns: `many tools`, `many appointments`. It is common in questions and negatives and is also possible in positive statements.
+A large number, used before plural countable nouns: `many tools`, `many appointments`. Lesson 19 and its homework used familiar there and have questions. It is common in questions and negatives and is also possible in positive statements.
 _Avoid_: `many equipment`, or treating many as restricted to questions and negatives.
 
 **`not many` / `not a lot of`**:
 Say that a number or amount is not large. Unlike `not any`, they do not explicitly report zero; zero is still a possible quantity.
 _Avoid_: Teaching them as necessarily meaning that some are present.
 
-Lesson 19 prepares many in familiar there and have questions, with not many as an optional there-negative extension. Not a lot of remains deferred. None is recorded as taught until delivery is confirmed.
+The submitted Lesson 19 homework correctly constructs not many in three there negatives. Independent understanding of its meaning has not been verified. Not a lot of remains prepared and deferred.
